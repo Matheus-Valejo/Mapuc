@@ -8,7 +8,7 @@
         "predio": "frings",
         "nome": "Ala Frings",
         "descricao": "Ala Frings",
-        "imagem": "https://www.cimentoitambe.com.br/investimento-em-pesquisa-destaca-curso-de-engenharia-civil-da-puc-rj/",
+        "imagem": "",
         "nivel": 1
       },
       "geometry": {
@@ -26,7 +26,7 @@
         "predio": "kennedy",
         "nome": "Ala Kennedy",
         "descricao": "Ala Kennedy",
-        "imagem": "https://www.puc-rio.br/ensinopesq/somospuc/",
+        "imagem": "",
         "nivel": 1
       },
       "geometry": {
@@ -44,7 +44,7 @@
         "predio": "leme",
         "nome": "Edifício Cardeal Leme",
         "descricao": "Edifício Cardeal Leme",
-        "imagem": "https://www.puc-rio.br/sobrepuc/campus/",
+        "imagem": "",
         "nivel": 1
       },
       "geometry": {
@@ -62,7 +62,7 @@
         "predio": "kennedy",
         "nome": "Bandeijão",
         "descricao": "Restaurante Universitário",
-        "imagem": "https://puc-riodigital.com.puc-rio.br/cgi/cgilua.exe/sys/start.htm?infoid=9959&sid=13",
+        "imagem": "",
         "nivel": 2,
         "andar": "terreo"
       },
@@ -81,7 +81,7 @@
         "predio": "rdc",
         "nome": "Rio Data Centro",
         "descricao": "RDC",
-        "imagem": "https://www.instagram.com/p/C5ZUR_BuGJ-/",
+        "imagem": "",
         "nivel": 1
       },
       "geometry": {
@@ -99,7 +99,7 @@
         "predio": "Museu Universitário Solar Grandjean de Montigny",
         "nome": "Museu Universitário Solar Grandjean de Montigny",
         "descricao": "Museu Universitário Solar Grandjean de Montigny",
-        "imagem": "https://pt.wikipedia.org/wiki/Solar_Grandjean_de_Montigny",
+        "imagem": "",
         "nivel": 1
       },
       "geometry": {
@@ -117,7 +117,7 @@
         "predio": "nit",
         "nome": "Núcleos de Inovação Tecnológica",
         "descricao": "",
-        "imagem": "https://www.google.com/imgres?q=nit puc rio&imgurl=https%3A%2F%2Fwww.inf.puc-rio.br%2Fwordpress%2Fwp-content%2Fuploads%2F2017%2F01%2Flogo_btg-280x175.png&imgrefurl=https%3A%2F%2Fwww.inf.puc-rio.br%2Flaboratorios%2F&docid=SmNDPh1eAsYXxM&tbnid=b1saH4irujdG2M&vet=12ahUKEwiy6eDGpJaXAxXhErkGHan0AOoQnPAOegQITRAA..i&w=280&h=175&hcb=2&ved=2ahUKEwiy6eDGpJaXAxXhErkGHan0AOoQnPAOegQITRAA",
+        "imagem": "",
         "nivel": 1
       },
       "geometry": {
@@ -135,7 +135,7 @@
         "predio": "leme",
         "nome": "Programa Institucional de Permanência Estudantil",
         "descricao": "Programa Institucional de Permanência Estudantil compreende as atividades continuadas destinadas a assegurar condições assistenciais comprometidas com a melhoria da vida acadêmica dos estudantes da PUC-Rio",
-        "imagem": "https://www.puc-rio.br/sobrepuc/admin/vrc/inclusao_social/cba/fesp/",
+        "imagem": "",
         "nivel": 2,
         "andar": "terreo"
       },
@@ -154,7 +154,7 @@
         "predio": "leme",
         "nome": "Programa de Pós-Graduação em Metrologia da PUC-Rio",
         "descricao": "Programa de Pós-graduação em Metrologia (PósMQI) da PUC-Rio tem o objetivo de a formação e a capacitação de recursos humanos especializados em metrologia e suas áreas correlatas para suprir necessidades do Sistema Nacional de Metrologia, Normalização e Qualidade Industrial (Sinmetro).",
-        "imagem": "https://www.youtube.com/channel/UCK8mf0IasMh34KYHFL_pnGA",
+        "imagem": "",
         "nivel": 2,
         "andar": "terreo"
       },
@@ -173,7 +173,7 @@
         "predio": "nit",
         "nome": "Laboratório de Graduação (LAB-GRAD)",
         "descricao": "A missão do laboratório é disponibilizar a infraestrutura necessária para o desenvolvimento acadêmico adequado dos alunos de graduação, viabilizando o estudo, a pesquisa e a realização de todos os trabalhos previstos ao longo do curso.",
-        "imagem": "https://informatica.ufes.br/pt-br/laboratorio-de-graduacao-labgrad",
+        "imagem": "",
         "nivel": 2,
         "andar": "terreo"
       },
@@ -192,7 +192,7 @@
         "predio": "leme",
         "nome": "RioBotz",
         "descricao": "Nós projetamos, otimizamos e construímos estruturas mecânicas, sistemas de locomoção e atuadores.",
-        "imagem": "https://www.tupi.fm/sentinelas/robos-da-riobotz-puc-rio-vao-brilhar-na-rio2c-neste-domingo/",
+        "imagem": "",
         "nivel": 2,
         "andar": "terreo"
       },
@@ -211,7 +211,7 @@
         "predio": "leme",
         "nome": "Departamento de Filosofia da PUC-Rio",
         "descricao": "O Departamento de Filosofia da PUC-Rio visa a formação de pesquisadores e professores de Filosofia, tanto em seu curso de Graduação (Bacharelado e Licenciatura) como no de Pós-Graduação (Mestrado e Doutorado). ",
-        "imagem": "http://www.fil.puc-rio.br/",
+        "imagem": "",
         "nivel": 2,
         "andar": 11
       },
@@ -230,7 +230,7 @@
         "predio": "frings",
         "nome": "Biblioteca Central",
         "descricao": "A Biblioteca Central (BC), localizada no Ed. da Amizade, Ala Frings, 3º andar, reúne acervo do Sistema de Bibliotecas, que compreende livros, teses e dissertações, periódicos, documentos especiais, entre outros materiais.",
-        "imagem": "https://www.instagram.com/p/DLA_L5Bpvw4/",
+        "imagem": "",
         "nivel": 2,
         "andar": 3
       },
@@ -249,7 +249,7 @@
         "predio": "ginasio",
         "nome": "Espaço Cultural e Esportivo Pe. Ormindo Viveiros de Castro (Ginásio)",
         "descricao": "No Espaço Cultural e Esportivo Pe. Ormindo Viveiros de Castro, são realizadas as aulas de educação física e treinamento das equipes representativas, treinamento das equipes das Atléticas dos cursos, atividades culturais, encontros culturais e sociais promovidos por departamentos e unidades, pela Coordenação de Atividades Comunitárias e Culturais assim como pelo Diretório Central dos Estudantes. Também, na forma de cessão, atende as Escolas do entorno para atividades culturais e formaturas de final de ano.",
-        "imagem": "https://www.puc-rio.br/sobrepuc/admin/vrc/campus/espacos/imagens/img_vrc_campus_ginasio.png",
+        "imagem": "",
         "nivel": 1
       },
       "geometry": {
@@ -267,7 +267,7 @@
         "predio": "LABSEM",
         "nome": "Laboratório de Semicondutores (LabSem)",
         "descricao": "Integrado ao Grupo de Optoeletrônica do Centro de Estudos em Telecomunicações (CETUC) do Departamento de Engenharia Elétrica (DEE) da PUC-Rio, o Laboratório de Semicondutores (LabSem) conta com equipamentos de última geração, capazes de fornecer amostras de qualidade comparável aos mais altos padrões internacionais.  No LabSem são realizadas pesquisas básica e aplicada na área de materiais semicondutores III-V para dispositivos eletrônicos e optoeletrônicos utilizados em telecomunicações.",
-        "imagem": "https://www.facebook.com/LabSem/",
+        "imagem": "",
         "nivel": 1
       },
       "geometry": {
@@ -285,7 +285,7 @@
         "predio": "nenhum",
         "nome": "Couve-Flor",
         "descricao": "Restaurante estilizado de especialidades variadas em buffet de opções seletas inclinadas à cozinha francesa.",
-        "imagem": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TOGzbsm0tPegTEycUDzuNxy3UsZ2tSu4iucvrWTGSWmRtyHah_h9md_wLqzNqFc1OVJTi5Nu6daQjY30URhv-QekDFql3ScEHIGQHfxrWQ92lpfpy3--Lv-MdKKw917QCg8rpP=s680-w680-h510-rw",
+        "imagem": "",
         "nivel": 1
       },
       "geometry": {
@@ -303,7 +303,7 @@
         "predio": "leme",
         "nome": "Centro Técnico Científico",
         "descricao": "Infraestrutura de alto nível e as pesquisas de padrão internacional realizadas no CTC, incentivando a interação com diferentes setores da indústria, via projetos de P&D ou serviços especializados..",
-        "imagem": "https://www.google.com/imgres?q=ctc puc rio&imgurl=https%3A%2F%2Fwww.ctc.puc-rio.br%2FUpload%2FImagem%2F2018%2F05%2FCTC-para-o-site.jpg&imgrefurl=https%3A%2F%2Fwww.ctc.puc-rio.br%2Foito-cursos-do-ctcpuc-rio-abrem-as-inscricoes-para-pos-graduacao&docid=jcZ3gIOFCkVyhM&tbnid=U05WzrROqo8aQM&vet=12ahUKEwjRz6KcuJaXAxXBq5UCHYM8A_UQnPAOegQIUBAA..i&w=800&h=520&hcb=2&ved=2ahUKEwjRz6KcuJaXAxXBq5UCHYM8A_UQnPAOegQIUBAA",
+        "imagem": "",
         "nivel": 2,
         "andar": 2
       },
@@ -322,7 +322,7 @@
         "predio": "NRCP",
         "nome": "Núcleo Regional de Competência em Petróleo (NRCP)",
         "descricao": "é um centro de excelência em pesquisa, desenvolvimento e inovação voltado para a indústria de óleo, gás e energia",
-        "imagem": "https://www.hmaarquitetura.com/puc-rj-nrcp",
+        "imagem": "",
         "nivel": 1
       },
       "geometry": {
@@ -340,7 +340,7 @@
         "predio": "leme",
         "nome": "Megamatte Puc-Rio",
         "descricao": "Rede de lanchonetes serve variações de erva mate orgânica, sucos, cafés, salgados e doces, em clima informal.",
-        "imagem": "https://www.google.com/imgres?q=megamatte&imgurl=https%3A%2F%2Fdynamic-media-cdn.tripadvisor.com%2Fmedia%2Fphoto-o%2F17%2F9a%2Fb0%2Fed%2Ffrente-de-loja.jpg%3Fw%3D500%26h%3D-1%26s%3D1&imgrefurl=https%3A%2F%2Fwww.tripadvisor.com.br%2FRestaurant_Review-g303506-d6867903-Reviews-Megamatte_Centro_Empresarial_Barra_Shopping-Rio_de_Janeiro_State_of_Rio_de_Janeir.html&docid=CuWmuyxkwZ5ApM&tbnid=rCddHgnH-ZoAZM&vet=12ahUKEwiAmaHn8KKXAxXppZUCHZiNIdgQnPAOegQINxAA..i&w=500&h=334&hcb=2&ved=2ahUKEwiAmaHn8KKXAxXppZUCHZiNIdgQnPAOegQINxAA",
+        "imagem": "",
         "nivel": 2,
         "andar": "terreo"
       },
@@ -359,7 +359,7 @@
         "predio": "nenhum",
         "nome": "Pastoral Universitária Anchieta",
         "descricao": "A Pastoral Universitária é o serviço à comunidade acadêmica oferecido desde a experiência cristã católica, sob o entusiasmo da fé, do Evangelho e dos valores do Reino de Deus.",
-        "imagem": "https://cargocollective.com/joaotavares/Logo-Pastoral-Universitaria-Anchieta",
+        "imagem": "",
         "nivel": 1
       },
       "geometry": {
