@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Regressão: localização compartilhada</title>
+<p>GPS simulado: o primeiro pedido recebe uma posição de dois minutos atrás.
+Pedidos adicionais não recebem resposta, reproduzindo o travamento.</p>
+<button id="move">Simular deslocamento</button>
+<button id="deny">Simular permissão negada</button>
+<output id="state"></output>
+<puc-map style="height:80vh;--puc-map-size:min(78vw,65vh,620px)"></puc-map>
+<script>
+let requests = 0, clears = 0;
+const watchers = new Map();
+const report = () => document.querySelector('#state').textContent =
+  `Pedidos: ${requests}; ativos: ${watchers.size}; encerrados: ${clears}`;
+const position = (lng, lat, age = 0) => ({
+  coords: { longitude: lng, latitude: lat, accuracy: 15 }, timestamp: Date.now() - age,
+});
+Object.defineProperty(navigator, 'geolocation', {value: {
+  watchPosition(success, error) {
+    const id = ++requests;
+    watchers.set(id, {success, error}); report();
+    if (id === 1) setTimeout(() => watchers.get(id)?.success(position(-43.2335494, -22.9808165, 120000)), 100);
+    return id;
+  },
+  clearWatch(id) { watchers.delete(id); clears++; report(); },
+}});
+document.querySelector('#move').onclick = () => watchers.forEach(w => w.success(position(-43.2330, -22.9801)));
+document.querySelector('#deny').onclick = () => watchers.forEach(w => w.error({code: 1, message: 'Permission denied'}));
+report();
+</script>
+<script type="module" src="/src/index.ts"></script>
+</html>
