@@ -33,8 +33,8 @@ Abra um lugar pelo pin ou pela busca e escolha uma das duas ações:
   inclusive quando o dispositivo permanece parado sem emitir novas posições.
   Caso contrário, ativa o controle e aguarda a autorização e a localização; a espera inicial
   libera o botão e mostra uma mensagem após 16 segundos. **Encerrar rota**
-  interrompe o GPS se ele foi ativado pela rota. Se você já o tinha ativado pelo
-  botão de localização, ele permanece ligado.
+  remove o trajeto e mantém a localização ativa, mesmo se ela foi ativada pela
+  rota. Use o botão de localização para desligar o acompanhamento.
 - **Começar rota a partir de um lugar:** abre a busca de origem, mantendo o lugar
   do card como destino. Selecionar um resultado desenha o trajeto.
 
@@ -74,4 +74,5 @@ de idade ao primeiro pedido e deixa qualquer pedido adicional sem resposta.
 2. Clique em **Simular deslocamento**: a distância deve mudar. Encerre a rota:
    o GPS previamente ativado deve permanecer ativo.
 3. Recarregue a página e inicie uma rota sem ativar o alvo antes: deve haver
-   somente um pedido. Encerre a rota: o contador de ativos deve voltar a zero.
+   somente um pedido. Encerre a rota: o contador deve continuar em `ativos: 1`.
+   Simule outro deslocamento: o ponto de localização deve se mover sem recriar a rota.

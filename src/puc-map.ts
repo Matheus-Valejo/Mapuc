@@ -325,7 +325,6 @@ export class PucMap extends LitElement {
 	@state() private routeOriginName = '';
 	private geolocate?: maplibregl.GeolocateControl;
 	private locationMode: 'off' | 'active' | 'background' = 'off';
-	private routeStartedLocation = false;
 	private latestLocation?: LocationFix;
 	private routeUsesLocation = false;
 	private routeLocationTimeout?: ReturnType<typeof setTimeout>;
@@ -338,13 +337,6 @@ export class PucMap extends LitElement {
 		this.routeGeneration++;
 		this.routeUsesLocation = false;
 		clearTimeout(this.routeLocationTimeout);
-		if (this.routeStartedLocation) {
-			// A background control first returns to follow mode, then switches off.
-			if (this.locationMode === 'background') this.geolocate?.trigger();
-			if (this.locationMode !== 'off') this.geolocate?.trigger();
-			this.map?.stop();
-		}
-		this.routeStartedLocation = false;
 		this.lastRoutePosition = undefined;
 		this.routeOrigin = undefined;
 		this.route = null;
@@ -422,11 +414,9 @@ export class PucMap extends LitElement {
 			if (this.latestLocation) this.acceptLocation(this.latestLocation);
 		} else {
 			this.latestLocation = undefined;
-			this.routeStartedLocation = true;
 			if (!this.geolocate?.trigger()) {
 				clearTimeout(this.routeLocationTimeout);
 				this.routeBusy = false;
-				this.routeStartedLocation = false;
 				this.routeMessage = 'O controle de localização ainda não está pronto. Tente novamente.';
 			}
 		}
