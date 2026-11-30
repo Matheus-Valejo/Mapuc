@@ -31,7 +31,7 @@ type PinProps = {
 	predio: string;
 	nome: string;
 	descricao: string;
-	imagem?: string;
+	imagem?: string | null;
 	nivel?: number;
 	andar?: number;
 	sala?: number;
@@ -607,6 +607,7 @@ export class PucMap extends LitElement {
 	}
 
 	private renderSidebar() {
+    const imageUrl = this.selectedPin?.imagem?.trim();
     return html`
         <aside
             class="sidebar ${this.sidebarOpen ? 'open' : ''}"
@@ -623,10 +624,11 @@ export class PucMap extends LitElement {
 			
 			
             ${this.selectedPin ? html`
-			${this.selectedPin.imagem ? html`
+			${imageUrl ? html`
                     <img
                         class="sidebar-image"
-                        src=${this.selectedPin.imagem}
+                        src=${imageUrl}
+                        alt=${this.selectedPin.nome}
                       
                     />
                 ` : ''}
