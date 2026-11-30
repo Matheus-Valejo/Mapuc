@@ -670,7 +670,7 @@ export class PucMap extends LitElement {
 				<div class="sidebar-info">
 					<span class="sidebar-label">Sala</span>
 					<br>
-					${this.selectedPin.nivel ?? 'Não informado'}
+					${this.selectedPin.sala ?? 'Não informado'}
 				</div>
 
 			</div>
